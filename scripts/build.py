@@ -161,13 +161,13 @@ def frame(w: int, h: int, title: str, body: str, c: dict, css: str = "") -> str:
             f"{body}</svg>\n")
 
 
-TITLE = ("Vinícius Oliveira, from data to DevOps. Animated pipeline: "
+TITLE = ("Vinícius Oliveira: Python, cloud and DevOps. Animated pipeline: "
          + ", ".join(s[0].lower() for s in STAGES) + ".")
 
 
 def hero(c: dict) -> str:
     out = [text(40, 74, "Vinícius Oliveira", 40, c["ink"], 700),
-           text(40, 110, "From data to DevOps: build it, test it, watch it run.", 19, c["soft"])]
+           text(40, 110, "Python, cloud and DevOps: build it, test it, watch it run.", 19, c["soft"])]
     xs, y = [84 + i * 134.4 for i in range(len(STAGES))], 182
     for i in range(len(xs) - 1):
         out.append(wire(i, xs[i] + 24, y, xs[i + 1] - 24, y, c))
@@ -183,7 +183,7 @@ def hero(c: dict) -> str:
 
 def hero_small(c: dict) -> str:
     out = [text(24, 56, "Vinícius Oliveira", 32, c["ink"], 700),
-           text(24, 90, "From data to DevOps:", 18, c["soft"]),
+           text(24, 90, "Python, cloud and DevOps:", 18, c["soft"]),
            text(24, 114, "build it, test it, watch it run.", 18, c["soft"])]
     x, ys = 45, [164 + i * 58 for i in range(len(STAGES))]
     for i in range(len(ys) - 1):

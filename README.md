@@ -2,12 +2,12 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/viniciusog1/viniciusog1/main/assets/hero-small-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/viniciusog1/viniciusog1/main/assets/hero-small-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/viniciusog1/viniciusog1/main/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/viniciusog1/viniciusog1/main/assets/hero-light.svg" width="100%" alt="Vinícius Oliveira, from data to DevOps. Animated pipeline: lint, types, test, build, deploy, observe.">
+  <img src="https://raw.githubusercontent.com/viniciusog1/viniciusog1/main/assets/hero-light.svg" width="100%" alt="Vinícius Oliveira: Python, cloud and DevOps. Animated pipeline: lint, types, test, build, deploy, observe.">
 </picture>
 
 <br>
 
-I work with Python, SQL and data, and I'm moving into **DevOps**. I started in IT support, setting up Linux and Windows machines, networks and backups. Today my projects cover the path from commit to dashboard: tested in CI, packaged in Docker and monitored with Prometheus and Grafana.
+I'm a Python developer and AWS Certified Solutions Architect – Associate, focused on **cloud and DevOps**. I started in IT support, setting up Linux and Windows machines, networks and backups. Today my projects cover the path from commit to dashboard: tested in CI, packaged in Docker and monitored with Prometheus and Grafana.
 
 [LinkedIn](https://www.linkedin.com/in/viniciusog1/) &nbsp;·&nbsp; [Email](mailto:viniciusog1010@gmail.com) &nbsp;·&nbsp; Brasília, Brazil
 
