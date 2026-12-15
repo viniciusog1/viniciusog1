@@ -43,12 +43,13 @@ PROJECTS = [
      ["Kubernetes manifests with Kustomize", "Prometheus metrics, OpenTelemetry traces"]),
     ("vox", "Vox", "Self-hosted voice, video and chat",
      ["Peer-to-peer WebRTC on Electron", "Cloudflare tunnel for remote access"]),
-    ("pokemon_api", "Pokémon ETL", "From API to dashboard",
-     ["Extract and clean with requests and pandas", "Published as a Streamlit app"]),
+    ("eks-jobs-platform", "EKS Jobs Platform", "Asynchronous job processing platform",
+     ["Terraform: remote state, budget, GitHub OIDC", "In progress: Amazon EKS, Argo CD, KEDA"]),
 ]
 
 LANG_COLORS = {"Python": "#3572A5", "JavaScript": "#f1e05a", "HTML": "#e34c26", "CSS": "#663399",
-               "Jupyter Notebook": "#DA5B0B", "Dockerfile": "#384d54", "Shell": "#89e051"}
+               "Jupyter Notebook": "#DA5B0B", "Dockerfile": "#384d54", "Shell": "#89e051",
+               "HCL": "#844FBA"}
 
 CYCLE = 14.0   # seconds per loop
 STEP = 1.7     # seconds per stage
