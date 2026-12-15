@@ -24,11 +24,12 @@ I work with Python, SQL and data, and I'm moving into **DevOps**. I started in I
 
 | Area | Tools |
 | --- | --- |
+| **Cloud** | AWS Certified Solutions Architect – Associate (SAA-C03) |
 | **CI and containers** | GitHub Actions, Docker, Docker Compose, Kubernetes manifests with Kustomize |
 | **Observability** | Prometheus, Grafana, OpenTelemetry, Jaeger |
 | **Backend** | Python, FastAPI, SQLAlchemy, Alembic, Redis, ARQ |
 | **Data and ML** | SQL, PostgreSQL, pandas, scikit-learn, Power BI |
 | **Quality** | pytest, ruff, mypy strict |
-| **Learning next** | AWS, Terraform, continuous delivery |
+| **Learning next** | Terraform, Amazon EKS, continuous delivery |
 
 <sub>This profile has its own pipeline: [GitHub Actions](https://github.com/viniciusog1/viniciusog1/actions/workflows/profile.yml) tests and rebuilds it every day. [See the code](scripts/build.py).</sub>
